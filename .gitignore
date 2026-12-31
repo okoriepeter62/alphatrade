@@ -1,0 +1,66 @@
+# Database credentials
+config.php
+database-config.php
+db-config.php
+db_connect.php
+database.php
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets.php
+credentials.php
+api-keys.php
+mail-config.php
+smtp-config.php
+
+# Database backups
+*.sql
+*.sql.gz
+*.sqlite
+*.db
+
+# Private user information
+uploads/
+private_uploads/
+private/
+kyc/
+receipts/
+documents/
+
+# Logs and temporary files
+*.log
+error_log
+php_error.log
+*.tmp
+*.temp
+*.bak
+*.old
+
+# Dependencies
+/vendor/
+node_modules/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local testing files
+ocr_read_test.php
+ocr_test.php
+sample_kyc.png
+
+# Sensitive administrator setup script
+admin/create_admin.php
+
+# Backup and testing files
+admin/dashboard_backup.php
+public/test_ocr.php
+public/test_parser.php
+
+# OCR test output
+public/--psm.txt
